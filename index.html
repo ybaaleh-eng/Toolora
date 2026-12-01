@@ -123,7 +123,7 @@ let en=false;function cv(s,to){for(const [a,b] of pairs)s=s.split(to?a:b).join(t
 function walk(root,to){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(n.nodeValue.trim())n.nodeValue=cv(n.nodeValue,to);root.querySelectorAll('*').forEach(e=>['placeholder','title','aria-label'].forEach(a=>{if(e.hasAttribute(a))e.setAttribute(a,cv(e.getAttribute(a),to))}))}
 function set(to){en=to;document.documentElement.lang=to?'en':'ar';document.documentElement.dir=to?'ltr':'rtl';walk(document.body,to);document.getElementById('langToggle').textContent=to?'العربية':'English';document.title=to?'Toolora — Free Online Tools':'Toolora — أدواتك المجانية أونلاين'}
 const b=document.createElement('button');b.id='langToggle';b.className='lang-switch';b.textContent='English';b.onclick=()=>set(!en);document.querySelector('.nav').appendChild(b);
-new MutationObserver(rs=>{if(en)rs.forEach(r=>{if(r.type==='childList')r.addedNodes.forEach(n=>{if(n.nodeType===3)n.nodeValue=cv(n.nodeValue,true);else if(n.nodeType===1)walk(n,true)});else if(r.type==='characterData')r.target.nodeValue=cv(r.target.nodeValue,true)})}).observe(document.body,{subtree:true,childList:true,characterData:true});
+new MutationObserver(rs=>{if(en)rs.forEach(r=>{if(r.type==='childList')r.addedNodes.forEach(n=>{if(n.nodeType===3)n.nodeValue=cv(n.nodeValue,true);else if(n.nodeType===1)walk(n,true)});else if(r.type==='characterData'){const before=r.target.nodeValue;const after=cv(before,true);if(after!==before)r.target.nodeValue=after}})}).observe(document.body,{subtree:true,childList:true,characterData:true});
 })();
 </script></body>
 </html>
