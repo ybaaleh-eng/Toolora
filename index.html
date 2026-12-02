@@ -135,7 +135,7 @@ if(tool==='watermark'||tool==='pagenumbers'){openModal(tool==='watermark'?'إض�
 
 }
 const requestedTool=new URLSearchParams(location.search).get('tool');
-if(['wordtopdf','pdftoword','merge'].includes(requestedTool)){setTimeout(()=>launch(requestedTool),0)}
+if(['wordtopdf','pdftoword','merge','compress','topdf','extract','deletepages','rotate'].includes(requestedTool)){setTimeout(()=>launch(requestedTool),0)}
 function savePdf(bytes,name){const blob=new Blob([bytes],{type:"application/pdf"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 </script>
 <style>.lang-switch{border:1px solid #7cdbb277;background:#7cdbb218;color:#a7f3d0;border-radius:10px;padding:8px 13px;font:inherit;font-weight:700;cursor:pointer}html[dir=ltr] .tool{text-align:left}html[dir=ltr] .nav,html[dir=ltr] .dialog-head,html[dir=ltr] .actions{direction:ltr}</style>
