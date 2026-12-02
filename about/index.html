@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>من نحن | Toolora</title>
+<meta name="description" content="تعرف على Toolora ورؤيتنا لتوفير أدوات ملفات مجانية وسهلة الاستخدام.">
+<link rel="canonical" href="https://toolora-di6.pages.dev/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolora">
+<meta property="og:title" content="About Toolora | Toolora">
+<meta property="og:description" content="Learn about Toolora and our goal of making simple, free file tools accessible.">
+<meta property="og:url" content="https://toolora-di6.pages.dev/about/">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#26364e;--text:#f4f7fb;--muted:#aab7c9;--brand:#7cdbb2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#1b3c49 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.8 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+.wrap{width:min(850px,92%);margin:auto}header{border-bottom:1px solid #ffffff18;padding:18px 0}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.logo{font-size:24px;font-weight:850;color:var(--text);text-decoration:none}.logo span{color:var(--brand)}.links{display:flex;gap:14px;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-size:14px}.lang{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:7px 13px;border-radius:9px;cursor:pointer}
+main{padding:44px 0 65px}h1{font-size:clamp(30px,5vw,42px);line-height:1.25;margin:0 0 8px}h2{font-size:21px;margin:28px 0 7px;color:var(--brand)}p,li{color:var(--muted)}.intro{font-size:17px;margin:0 0 25px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:15px 0}.updated{font-size:13px;color:#8192a9}.en{display:none}body.english{direction:ltr}body.english .ar{display:none}body.english .en{display:block}body.english .inline-en{display:inline}a{color:var(--brand)}footer{border-top:1px solid #ffffff18;padding:22px 0;color:var(--muted);font-size:13px;text-align:center}footer a{margin:0 8px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="/"><span>Tool</span>ora</a><nav class="links"><a href="/">الرئيسية / Home</a><a href="/privacy-policy/">الخصوصية / Privacy</a><a href="/about/">من نحن / About</a><a href="/contact/">اتصل بنا / Contact</a></nav><button class="lang" id="lang" type="button">English</button></div></header>
+<main class="wrap">
+<div class="ar">
+<h1>من نحن</h1><p class="intro">Toolora موقع أدوات عبر الإنترنت يساعدك على إنجاز المهام اليومية للملفات والنصوص بسهولة.</p>
+<section class="panel"><h2>ماذا يقدم Toolora؟</h2><p>يوفر الموقع مجموعة أدوات للتعامل مع ملفات PDF والصور والنصوص، مثل دمج ملفات PDF وتحويل الصور إلى PDF وضغط الصور واستخراج الصفحات وتدويرها، إضافة إلى أدوات لتنظيف النصوص وتنسيقها.</p></section><section class="panel"><h2>كيف نعمل؟</h2><p>نركز على واجهة واضحة وسهلة، وعلى إتاحة الأدوات مباشرة من المتصفح دون الحاجة إلى إنشاء حساب. صُممت عمليات معالجة الملفات المتاحة لتتم محلياً في المتصفح متى كانت الأداة تعتمد ذلك.</p></section><section class="panel"><h2>هدفنا</h2><p>أن نجعل الأدوات الرقمية الأساسية متاحة للجميع بطريقة بسيطة، مع تحسين الموقع وإضافة أدوات مفيدة تدريجياً.</p></section><section class="panel"><h2>تواصل معنا</h2><p>يسعدنا استقبال الملاحظات وبلاغات الأخطاء والاقتراحات عبر صفحة <a href="/contact/">اتصل بنا</a>.</p></section>
+</div>
+<div class="en">
+<h1>About Toolora</h1><p class="intro">Toolora is an online toolkit designed to make everyday file and text tasks simpler.</p>
+<section class="panel"><h2>What Toolora offers</h2><p>The site provides tools for PDF files, images and text, including merging PDFs, converting images to PDF, compressing images, extracting and rotating pages, and cleaning or formatting text.</p></section><section class="panel"><h2>How we work</h2><p>We focus on a clear, easy-to-use interface and direct access from your browser without requiring an account. Available file-processing operations are designed to run locally in the browser where the tool supports it.</p></section><section class="panel"><h2>Our goal</h2><p>Our goal is to make useful everyday digital tools accessible to everyone, while steadily improving the site and adding genuinely useful features.</p></section><section class="panel"><h2>Get in touch</h2><p>We welcome feedback, bug reports and suggestions through our <a href="/contact/">contact page</a>.</p></section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Toolora · <a href="/">الرئيسية / Home</a> · <a href="/privacy-policy/">سياسة الخصوصية / Privacy</a> · <a href="/terms/">شروط الاستخدام / Terms</a></div></footer>
+<script>
+const btn=document.getElementById('lang');
+btn.addEventListener('click',()=>{const english=document.body.classList.toggle('english');document.documentElement.lang=english?'en':'ar';document.documentElement.dir=english?'ltr':'rtl';btn.textContent=english?'العربية':'English';});
+</script>
+</body></html>
