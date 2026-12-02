@@ -29,4 +29,9 @@
   <url><loc>https://toolora-di6.pages.dev/clean-text/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://toolora-di6.pages.dev/remove-duplicate-lines/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://toolora-di6.pages.dev/reverse-text-lines/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <url><loc>https://toolora-di6.pages.dev/guides/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolora-di6.pages.dev/guides/merge-pdf/</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolora-di6.pages.dev/guides/compress-images/</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolora-di6.pages.dev/guides/pdf-to-word/</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
 </urlset>
